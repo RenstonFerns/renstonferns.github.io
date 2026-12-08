@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-07T21:51:36.012672+00:00",
+ "updated": "2026-12-08T07:40:47.644659+00:00",
  "source": "orcid",
- "count": 38,
+ "count": 39,
  "journals": [
   {
    "name": "International Journal of Hydrogen Energy",
@@ -24,15 +24,15 @@
    "count": 3
   },
   {
+   "name": "Journal of CO2 Utilization",
+   "count": 3
+  },
+  {
    "name": "Applied Energy",
    "count": 2
   },
   {
    "name": "Processes",
-   "count": 2
-  },
-  {
-   "name": "Journal of CO2 Utilization",
    "count": 2
   },
   {
