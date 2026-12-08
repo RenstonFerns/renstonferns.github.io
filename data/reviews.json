@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-08T07:40:47.644659+00:00",
+ "updated": "2026-12-08T08:27:10.339044+00:00",
  "source": "orcid",
- "count": 39,
+ "count": 40,
  "journals": [
   {
    "name": "International Journal of Hydrogen Energy",
@@ -28,6 +28,10 @@
    "count": 3
   },
   {
+   "name": "Journal of Cleaner Production",
+   "count": 2
+  },
+  {
    "name": "Applied Energy",
    "count": 2
   },
@@ -45,10 +49,6 @@
   },
   {
    "name": "Industrial Crops and Products",
-   "count": 1
-  },
-  {
-   "name": "Journal of Cleaner Production",
    "count": 1
   },
   {
