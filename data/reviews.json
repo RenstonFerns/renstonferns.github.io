@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T00:55:15.416328+00:00",
+ "updated": "2026-12-20T06:17:09.118409+00:00",
  "source": "orcid",
- "count": 41,
+ "count": 42,
  "journals": [
   {
    "name": "International Journal of Hydrogen Energy",
@@ -12,15 +12,15 @@
    "count": 6
   },
   {
-   "name": "Fuel Processing Technology",
-   "count": 3
+   "name": "Bioresource Technology Reports",
+   "count": 4
   },
   {
    "name": "Fuel",
    "count": 3
   },
   {
-   "name": "Bioresource Technology Reports",
+   "name": "Fuel Processing Technology",
    "count": 3
   },
   {
