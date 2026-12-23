@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T21:27:36.182550+00:00",
- "source": "orcid+openalex",
+ "updated": "2026-12-23T02:17:08.649369+00:00",
+ "source": "scholar+orcid+openalex",
  "items": [
   {
    "title": "Assessing the potential of an integrated bio-/e-methanol production pathway from Saudi date palm fruit and its residues using process modelling, techno-economic analysis and life-cycle assessment",
@@ -69,6 +69,23 @@
    "added": "2026-10-26"
   },
   {
+   "title": "A Joule cycle-based approach to recover waste heat from marine and heavy-duty vehicles",
+   "authors": [
+    "S. R. Gubba",
+    "R. V. Kodaboina",
+    "K. Y. Kenkoh",
+    "R. J. Fernandes",
+    "J. W. G. Turner"
+   ],
+   "venue": "Energy",
+   "year": 2025,
+   "type": "journal",
+   "doi": "10.1016/j.energy.2025.138755",
+   "first_author": false,
+   "cites": 5,
+   "added": "2026-10-26"
+  },
+  {
    "title": "Techno-Economic Analysis of an Integrated E-Methanol Production Plant Utilizing First and Second Generation Biomass Resources",
    "authors": [
     "R. J. Fernandes",
@@ -83,23 +100,6 @@
    "doi": "10.4271/2025-01-0182",
    "first_author": true,
    "cites": 5,
-   "added": "2026-10-26"
-  },
-  {
-   "title": "A Joule cycle-based approach to recover waste heat from marine and heavy-duty vehicles",
-   "authors": [
-    "S. R. Gubba",
-    "R. V. Kodaboina",
-    "K. Y. Kenkoh",
-    "R. J. Fernandes",
-    "J. W. G. Turner"
-   ],
-   "venue": "Energy",
-   "year": 2025,
-   "type": "journal",
-   "doi": "10.1016/j.energy.2025.138755",
-   "first_author": false,
-   "cites": 4,
    "added": "2026-10-26"
   },
   {
@@ -181,11 +181,11 @@
   }
  ],
  "scholar": {
-  "citations": 72,
+  "citations": 73,
   "h_index": 5,
   "i10_index": 1
  },
- "scholar_fetched": "2026-12-22T00:32:42.308749+00:00",
+ "scholar_fetched": "2026-12-23T02:17:08.649369+00:00",
  "scholar_articles": [
   {
    "title": "Life cycle assessment of ammonia and hydrogen as alternative fuels for marine internal combustion engines",
@@ -200,6 +200,13 @@
    "authors": "RJ Fernandes, D Nguyen, MR Shakeel, JWG Turner",
    "publication": "WCX SAE World Congress Experience 288443, 2024",
    "year": "2024"
+  },
+  {
+   "title": "A Joule cycle-based approach to recover waste heat from marine and heavy-duty vehicles",
+   "cites": 5,
+   "authors": "SR Gubba, RV Kodaboina, KY Kenkoh, R Fernandes, JWG Turner",
+   "publication": "Energy 337, 138755, 2025",
+   "year": "2025"
   },
   {
    "title": "Techno-economic analysis of an integrated e-methanol production plant utilizing first and second generation biomass resources",
@@ -221,13 +228,6 @@
    "authors": "D Nguyen, R Fernandes, JWG Turner",
    "publication": "16th International Conference on Engines & Vehicles 343443, 2023",
    "year": "2023"
-  },
-  {
-   "title": "A Joule cycle-based approach to recover waste heat from marine and heavy-duty vehicles",
-   "cites": 4,
-   "authors": "SR Gubba, RV Kodaboina, KY Kenkoh, R Fernandes, JWG Turner",
-   "publication": "Energy 337, 138755, 2025",
-   "year": "2025"
   },
   {
    "title": "Investigating the effect of intake temperature on hydrogen HCCI engine combustion and performance characteristics",
