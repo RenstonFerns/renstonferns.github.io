@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:20:33.042819+00:00",
+ "updated": "2026-12-30T15:05:59.782150+00:00",
  "source": "orcid+openalex",
  "items": [
   {
@@ -20,6 +20,22 @@
    "key": "bb-datepalm",
    "url": "https://www.sciencedirect.com/science/article/pii/S0961953426012146",
    "added": "2026-10-26"
+  },
+  {
+   "title": "Screening scripts and data for: Circular methanol from first-generation ethanol biorefineries: carbon potential, electricity limits and seasonal cost across four operating archetypes",
+   "authors": [
+    "R. J. Fernandes",
+    "M. R. Shakeel",
+    "H. G. Im",
+    "J. W. G. Turner"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "year": 2026,
+   "type": "journal",
+   "doi": "10.5281/zenodo.25702510",
+   "first_author": true,
+   "cites": 0,
+   "added": "2026-12-30"
   },
   {
    "title": "Circular Carbon E-Fuels from Agro-Biomass: Techno-Economic, Environmental and Combustion Assessment Towards a Nation-Centric Sustainable Fuel Strategy",
